@@ -126,7 +126,7 @@ Validation and analysis workflows:
 - `02_monte_carlo_validation.ipynb`
   - Geometric Brownian motion simulation
   - Monte Carlo pricing convergence
-  - Pathwise Greek estimation
+  - Finite-difference MC Greeks (common random numbers)
   - Sampling-noise analysis
 
 - `03_implied_volatility.ipynb`
