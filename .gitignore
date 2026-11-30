@@ -1,3 +1,15 @@
+# Python
 __pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Jupyter
 .ipynb_checkpoints/
 .virtual_documents/
+
+# Environments
+.venv/
+venv/
+.env

@@ -9,12 +9,12 @@ def _d_2(K:float, S:float, T:float, r:float, sigma:float):
     
 def call_price(K:float, S:float, T:float, r:float, sigma:float):
     d_1 = _d_1(K, S, T, r, sigma)
-    d_2 = d_1 - sigma*np.sqrt(T)
+    d_2 = _d_2(K, S, T, r, sigma)
     return norm.cdf(d_1) * S - norm.cdf(d_2) * K * np.exp(-r * T)
 
 def put_price(K:float, S:float, T:float, r:float, sigma:float):
     d_1 = _d_1(K, S, T, r, sigma)
-    d_2 = d_1 - sigma*np.sqrt(T)
+    d_2 = _d_2(K, S, T, r, sigma)
     return -1 * norm.cdf(-1 * d_1) * S + norm.cdf(-1 * d_2) * K *np.exp(-r * T)
 
 def delta(K:float, S:float, T:float, r:float, sigma:float, is_call: bool = True):
@@ -30,4 +30,4 @@ def gamma(K:float, S:float, T:float, r:float, sigma:float):
 
 def vega(K:float, S:float, T:float, r:float, sigma:float):
     d_1 = _d_1(K, S, T, r, sigma)
-    return S * np.sqrt(T) * norm.pdf(d_1)
+    return S * np.sqrt(T) * norm.pdf(d_1)

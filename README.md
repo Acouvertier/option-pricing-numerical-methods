@@ -82,6 +82,7 @@ Interpolated implied volatility surface constructed from filtered SPY option cha
 option-pricing-numerical-methods/
 │
 ├── README.md
+├── LICENSE
 ├── pyproject.toml
 ├── requirements.txt
 │
@@ -100,10 +101,10 @@ option-pricing-numerical-methods/
 │        ├── pde.py
 │        └── monte_carlo.py
 │
-├── tests/
-├── docs/
-├── data/
 └── figures/
+     ├── iv_skews.png
+     ├── iv_surface.png
+     └── mc_convergence.png
 ```
 
 ### `src/option_pricing/`
@@ -218,17 +219,19 @@ git clone https://github.com/Acouvertier/option-pricing-numerical-methods.git
 cd option-pricing-numerical-methods
 ```
 
-Install dependencies:
+Install the package together with the extra dependencies the notebooks use (pandas, yfinance, Jupyter):
 
 ```bash
-pip install -r requirements.txt
+pip install -e ".[notebooks]"
 ```
 
-Optional editable installation:
+To install only the core library (numpy, scipy, matplotlib):
 
 ```bash
 pip install -e .
 ```
+
+Alternatively, `pip install -r requirements.txt` installs all dependencies without installing the package. The notebooks add `src/` to the import path through `notebooks/_setup.py`, so they run either way.
 
 ---
 
@@ -263,4 +266,4 @@ Planned future additions include:
 
 ## Disclaimer
 
-This repository is intended for educational, numerical-methods, and research purposes. The implementations are designed to study pricing behavior, convergence properties, and volatility structure rather than to serve as production trading or risk-management infrastructure.
+This repository is intended for educational, numerical-methods, and research purposes. The implementations are designed to study pricing behavior, convergence properties, and volatility structure rather than to serve as production trading or risk-management infrastructure.
