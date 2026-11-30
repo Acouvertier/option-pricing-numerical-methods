@@ -30,4 +30,4 @@ def gamma(K:float, S:float, T:float, r:float, sigma:float):
 
 def vega(K:float, S:float, T:float, r:float, sigma:float):
     d_1 = _d_1(K, S, T, r, sigma)
-    return S * np.sqrt(T) * norm.pdf(d_1)
+    return S * np.sqrt(T) * norm.pdf(d_1)

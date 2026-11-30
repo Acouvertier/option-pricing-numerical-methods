@@ -266,4 +266,4 @@ Planned future additions include:
 
 ## Disclaimer
 
-This repository is intended for educational, numerical-methods, and research purposes. The implementations are designed to study pricing behavior, convergence properties, and volatility structure rather than to serve as production trading or risk-management infrastructure.
+This repository is intended for educational, numerical-methods, and research purposes. The implementations are designed to study pricing behavior, convergence properties, and volatility structure rather than to serve as production trading or risk-management infrastructure.
